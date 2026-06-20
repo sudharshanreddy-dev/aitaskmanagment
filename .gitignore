@@ -1,11 +1,22 @@
 # Dependency directories
 node_modules/
 jspm_packages/
+.pnpm-store/
 
 # Build outputs
 dist/
 build/
 out/
+.next/
+.nuxt/
+.svelte-kit/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+
+# Vite cache
+.vite/
 
 # Local env files (highly sensitive, contains Supabase and Gemini keys)
 .env
@@ -13,6 +24,8 @@ out/
 .env.development.local
 .env.test.local
 .env.production.local
+.env.*.local
+.env*.local
 
 # Logs
 npm-debug.log*
@@ -39,8 +52,16 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+*.swo
 
-# Prisma Client (optional, but standard practice since it's generated locally)
-# schema.prisma generator outputs to node_modules by default, but ignore any local sqlite or DB files
+# Prisma Client / Local DB
 *.db
 *.db-journal
+
+# Debugging and Testing outputs
+coverage/
+.nyc_output/
+.tap/
+.eslintcache
+.stylelintcache
+.prettiercache
